@@ -1,9 +1,9 @@
 * [Home](Home)
 * [ハンドランチってなに？](ハンドランチってなに？)
 * [フリーフライトってなに？](フリーフライトってなに？)
-* <details>　<summary>  O崎機の紹介 </summary>
+<details>　<summary>  O崎機の紹介 </summary>
 
-    [O崎機の紹介](O崎機の紹介) 
+    [特徴](O崎機の紹介) 
     * 上垂直尾翼
     * 双垂直尾翼 
-  </details>
+</details>
