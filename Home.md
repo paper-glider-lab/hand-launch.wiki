@@ -7,6 +7,7 @@ Welcome to the hand-launch wiki!
 ![Okazaki_7505699](https://github.com/user-attachments/assets/9a8cd7a5-659d-4ee2-8442-28ad22699217)
 
 ここでは，達人たちの機体を紹介しながら．航空力学，流体力学，素材科学などにもつながるような考察を深めたいと思います．
+もちろん，深くかんがえず，紙グライダーを単なるホビーとして楽むこともできます．
 
 # Link
  - [Free Flight ハンドランチグライダー練習風景 HLG DLG Practice 2026-3-22](https://www.youtube.com/watch?v=WZWxELdnSMk)
