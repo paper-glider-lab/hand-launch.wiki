@@ -9,6 +9,3 @@ Welcome to the hand-launch wiki!
 ここでは，達人たちの機体を紹介しながら．航空力学，流体力学，素材科学などにもつながるような考察を深めたいと思います．
 もちろん，深くかんがえず，紙グライダーを単なるホビーとして楽むこともできます．
 
-# Link
- - [Free Flight ハンドランチグライダー練習風景 HLG DLG Practice 2026-3-22](https://www.youtube.com/watch?v=WZWxELdnSMk)
- - [翼型データ](http://airfoiltools.com/)
