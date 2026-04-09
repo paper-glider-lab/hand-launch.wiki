@@ -8,7 +8,6 @@
 * 上垂直尾翼
 * 双垂直尾翼 
 </details>
-
 <details>
 <summary>  実験室 </summary>
 
