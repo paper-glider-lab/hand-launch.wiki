@@ -2,13 +2,7 @@
 * [ハンドランチってなに？](ハンドランチってなに？)
 * [フリーフライトってなに？](フリーフライトってなに？)
 * [Links](Links)
-<details>
-<summary>  O崎機の紹介 </summary>
 
-* [特徴](O崎機の紹介) 
-* 上垂直尾翼
-* 双垂直尾翼 
-</details>
 <details open>
 <summary>  実験室 </summary>
 
@@ -18,4 +12,11 @@
 * 主翼
 * [高翼と低翼](高翼と低翼)
 * [バルサ翼の翼型](バルサ翼の翼型)
+</details>
+<details>
+<summary>  O崎機の紹介 </summary>
+
+* [特徴](O崎機の紹介) 
+* 上垂直尾翼
+* 双垂直尾翼 
 </details>
