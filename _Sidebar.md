@@ -9,7 +9,7 @@
 * 上垂直尾翼
 * 双垂直尾翼 
 </details>
-<details>
+<details open>
 <summary>  実験室 </summary>
 
 * [競技にこだわらず飛行実験](競技にこだわらず飛行実験)
