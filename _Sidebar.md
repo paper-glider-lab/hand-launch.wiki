@@ -22,6 +22,6 @@
 </details>
 
 <details open>
-<summary>  投げ方 </summary>
+<summary>  投げについてくわしく </summary>
 
 * [野球投げ（Over-Hand-Launch）](野球投げ（Over-Hand-Launch）)
