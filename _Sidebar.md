@@ -20,3 +20,8 @@
 * 上垂直尾翼
 * 双垂直尾翼 
 </details>
+
+<details open>
+<summary>  投げについて詳しく </summary>
+
+* [野球投げ（Over-Hand-Launch）](野球投げ（Over-Hand-Launch）)
