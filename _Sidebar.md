@@ -24,4 +24,4 @@
 <details open>
 <summary>  投げについてくわしく </summary>
 
-* [野球投げ（Over-Hand-Launch）](野球投げ（Over-Hand-Launch）)
+* [野球投げ（Over-Hand-Launch）と紙飛行機](野球投げ（Over-Hand-Launch）と紙飛行機)
